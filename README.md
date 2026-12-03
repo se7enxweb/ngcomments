@@ -18,3 +18,5 @@ already available settings and honors them.
 ## Project page
 
 You can find the project page on [projects.ez.no](http://projects.ez.no/ngcomments)
+
+**Official status:** Officially Approved for Exponential 6.
