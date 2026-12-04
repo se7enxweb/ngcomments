@@ -1,6 +1,6 @@
 {
-    "name": "netgen/ngcomments",
-    "description": "Netgen Comments is an eZ Publish extension that builds upon existing eZ Comments extension, adding AJAX commenting capabilities.",
+    "name": "se7enxweb/ngcomments",
+    "description": "Adds AJAX commenting to Exponential on top of the ezcomments extension.",
     "type": "exponential-extension",
     "license": "GPL-2.0",
     "authors": [
